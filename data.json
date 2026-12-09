@@ -151,7 +151,7 @@
         },
         {
           "turno": "Tarde",
-          "grandes": { "seño": "Claudia", "ayudantes": "Sol P" },
+          "grandes": { "seño": "Claudia", "ayudantes": "Bibi" },
           "peques": { "seño": "Vicky", "ayudantes": "Zele" }
         }
       ]
@@ -167,8 +167,8 @@
         },
         {
           "turno": "Tarde",
-          "grandes": { "seño": "Mari M.", "ayudantes": "Bibi" },
-          "peques": { "seño": "Flor", "ayudantes": "Santi" }
+          "grandes": { "seño": "Mari M.", "ayudantes": "Cele" },
+          "peques": { "seño": "Andre", "ayudantes": "Sol P" }
         }
       ]
     },
