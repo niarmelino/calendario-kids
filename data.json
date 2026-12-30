@@ -181,6 +181,54 @@
       "fecha": "2026-12-27",
       "titulo": "No habrá Iglesia Kids",
       "turnos": []
+    },
+    {
+      "fecha": "2027-01-03",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Mariela", "ayudantes": "Raquel y Andrea" },
+          "peques": { "seño": "Andre T", "ayudantes": "Jazmin" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Marce", "ayudantes": "Bibiana" },
+          "peques": { "seño": "Vicky", "ayudantes": "Cele" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-10",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Andrea", "ayudantes": "Solange" },
+          "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Juli", "ayudantes": "Sol Petroli" },
+          "peques": { "seño": "Flor", "ayudantes": "Santi" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-17",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Marce" },
+          "peques": { "seño": "Andrea" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-24",
+      "turnos": []
+    },
+    {
+      "fecha": "2027-01-31",
+      "turnos": []
     }
   ]
 }
