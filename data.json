@@ -188,11 +188,11 @@
         {
           "turno": "Mañana",
           "grandes": { "seño": "Mariela", "ayudantes": "Raquel y Andrea" },
-          "peques": { "seño": "Andre T", "ayudantes": "Jazmin" }
+          "peques": { "seño": "Claudia", "ayudantes": "Jazmin" }
         },
         {
           "turno": "Tarde",
-          "grandes": { "seño": "Marce", "ayudantes": "Bibiana" },
+          "grandes": { "seño": "Marce", "ayudantes": "Bibi" },
           "peques": { "seño": "Vicky", "ayudantes": "Cele" }
         }
       ]
@@ -202,13 +202,13 @@
       "turnos": [
         {
           "turno": "Mañana",
-          "grandes": { "seño": "Andrea", "ayudantes": "Luci Lemos" },
-          "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
+          "grandes": { "seño": "Anita", "ayudantes": "Luci C." },
+          "peques": { "seño": "Flor", "ayudantes": "Santi" }
         },
         {
           "turno": "Tarde",
-          "grandes": { "seño": "Juli", "ayudantes": "Sol Petroli" },
-          "peques": { "seño": "Flor", "ayudantes": "Santi" }
+          "grandes": { "seño": "Juli", "ayudantes": "Sol P." },
+          "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
         }
       ]
     },
@@ -217,18 +217,45 @@
       "turnos": [
         {
           "turno": "Mañana",
-          "grandes": { "seño": "Marce" },
-          "peques": { "seño": "Andrea" }
+          "grandes": { "seño": "Marce", "ayudantes": "Solange" },
+          "peques": { "seño": "Andre T", "ayudantes": "More" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Anto", "ayudantes": "Laura" },
+          "peques": { "seño": "Vicky", "ayudantes": "Agus" }
         }
       ]
     },
     {
       "fecha": "2027-01-24",
-      "turnos": []
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Claudia", "ayudantes": "Raquel y Andrea" },
+          "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Mariela", "ayudantes": "Sol P." },
+          "peques": { "seño": "Flor", "ayudantes": "Santi" }
+        }
+      ]
     },
     {
       "fecha": "2027-01-31",
-      "turnos": []
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Anto", "ayudantes": "Bibi" },
+          "peques": { "seño": "Andre T", "ayudantes": "Jazmin" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Anita", "ayudantes": "Laura" },
+          "peques": { "seño": "Juli", "ayudantes": "Agus" }
+        }
+      ]
     }
   ]
 }
