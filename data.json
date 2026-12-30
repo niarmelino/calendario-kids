@@ -181,6 +181,81 @@
       "fecha": "2026-12-27",
       "titulo": "No habrá Iglesia Kids",
       "turnos": []
+    },
+    {
+      "fecha": "2027-01-03",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Mariela", "ayudantes": "Raquel y Andrea" },
+          "peques": { "seño": "Claudia", "ayudantes": "Jazmin" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Marce", "ayudantes": "Bibi" },
+          "peques": { "seño": "Vicky", "ayudantes": "Cele" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-10",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Anita", "ayudantes": "Luci C." },
+          "peques": { "seño": "Flor", "ayudantes": "Santi" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Juli", "ayudantes": "Sol P." },
+          "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-17",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Marce", "ayudantes": "Solange" },
+          "peques": { "seño": "Andre T", "ayudantes": "More" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Anto", "ayudantes": "Laura" },
+          "peques": { "seño": "Vicky", "ayudantes": "Agus" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-24",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Claudia", "ayudantes": "Raquel y Andrea" },
+          "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Mariela", "ayudantes": "Sol P." },
+          "peques": { "seño": "Flor", "ayudantes": "Santi" }
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-31",
+      "turnos": [
+        {
+          "turno": "Mañana",
+          "grandes": { "seño": "Anto", "ayudantes": "Bibi" },
+          "peques": { "seño": "Andre T", "ayudantes": "Jazmin" }
+        },
+        {
+          "turno": "Tarde",
+          "grandes": { "seño": "Anita", "ayudantes": "Laura" },
+          "peques": { "seño": "Juli", "ayudantes": "Agus" }
+        }
+      ]
     }
   ]
 }
