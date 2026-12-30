@@ -218,7 +218,7 @@
         {
           "turno": "Mañana",
           "grandes": { "seño": "Marce", "ayudantes": "Solange" },
-          "peques": { "seño": "Andre T", "ayudantes": "More" }
+          "peques": { "seño": "Andre T", "ayudantes": "Andrea" }
         },
         {
           "turno": "Tarde",
@@ -232,7 +232,7 @@
       "turnos": [
         {
           "turno": "Mañana",
-          "grandes": { "seño": "Claudia", "ayudantes": "Raquel y Andrea" },
+          "grandes": { "seño": "Claudia", "ayudantes": "Raquel" },
           "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
         },
         {
