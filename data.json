@@ -202,12 +202,12 @@
       "turnos": [
         {
           "turno": "Mañana",
-          "grandes": { "seño": "Anita", "ayudantes": "Luci L." },
+          "grandes": { "seño": "Anita", "ayudantes": "Sol P." },
           "peques": { "seño": "Flor", "ayudantes": "Santi" }
         },
         {
           "turno": "Tarde",
-          "grandes": { "seño": "Juli", "ayudantes": "Sol P." },
+          "grandes": { "seño": "Juli", "ayudantes": "Luci L." },
           "peques": { "seño": "Mary A.", "ayudantes": "Alexis" }
         }
       ]
@@ -223,7 +223,7 @@
         {
           "turno": "Tarde",
           "grandes": { "seño": "Anto", "ayudantes": "Laura" },
-          "peques": { "seño": "Vicky", "ayudantes": "Agus" }
+          "peques": { "seño": "Vicky", "ayudantes": "More" }
         }
       ]
     },
